@@ -1,0 +1,65 @@
+
+.department-page {
+  padding: 35px;
+  min-height: 100vh;
+  background: #f4f6fb;
+  font-family: Arial, sans-serif;
+  color: #24344d;
+}
+
+.department-form,
+.department-list {
+  background: white;
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #0000000d;
+}
+
+.department-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.department-form input,
+.department-form textarea {
+  padding: 13px;
+  border: 1px solid #d5dce8;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.department-form textarea {
+  min-height: 90px;
+}
+
+.department-page button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #173b73;
+  color: white;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.department-list {
+  overflow-x: auto;
+}
+
+.department-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.department-list th,
+.department-list td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.department-list th {
+  background: #edf2fa;
+}

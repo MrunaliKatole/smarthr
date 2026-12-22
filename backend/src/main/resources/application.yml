@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: smarthr-backend
+  datasource:
+    url: jdbc:mysql://localhost:3306/smarthr?createDatabaseIfNotExist=true&serverTimezone=UTC
+    username: root
+    password: YOUR_MYSQL_PASSWORD
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: "CHANGE_THIS_TO_A_LONG_SECRET_AT_LEAST_32_CHARACTERS"
+    expiration: 86400000
+  hr:
+    code: "CHANGE_THIS_SECRET_CODE"

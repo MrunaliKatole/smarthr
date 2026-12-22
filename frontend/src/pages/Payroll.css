@@ -1,0 +1,181 @@
+
+.payroll-page {
+  padding: 30px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.payroll-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.payroll-heading h1 {
+  color: #172554;
+  margin-bottom: 8px;
+}
+
+.payroll-heading p {
+  color: #64748b;
+}
+
+.add-payroll-btn,
+.payroll-form-actions button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.payroll-form {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 10px #00000010;
+}
+
+.payroll-form h2,
+.payroll-table-container h2 {
+  color: #172554;
+  margin-bottom: 20px;
+}
+
+.payroll-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.payroll-form label {
+  display: block;
+  margin-bottom: 7px;
+  color: #334155;
+  font-weight: 500;
+}
+
+.payroll-form input,
+.payroll-form select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.payroll-form input:focus,
+.payroll-form select:focus {
+  border-color: #2563eb;
+}
+
+.payroll-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.payroll-form-actions .cancel-btn {
+  background: #64748b;
+}
+
+.payroll-form-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.payroll-table-container {
+  overflow-x: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px #00000008;
+}
+
+.payroll-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1100px;
+}
+
+.payroll-table th,
+.payroll-table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+.payroll-table th {
+  background: #eff6ff;
+  color: #1e3a8a;
+}
+
+.payroll-table td {
+  color: #334155;
+}
+
+.payment-status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.payment-status.paid {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.payment-status.pending {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 7px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+}
+
+.edit-btn {
+  background: #2563eb;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+.error {
+  color: #dc2626;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 700px) {
+  .payroll-page {
+    padding: 15px;
+  }
+
+  .payroll-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .payroll-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
