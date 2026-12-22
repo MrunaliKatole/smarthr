@@ -35,3 +35,12 @@ attendance, leaves and payroll from one dashboard.
 5. Open http://localhost:5173, click Create Account and sign up using the HR secret code.
 
 API docs (Swagger): http://localhost:8080/swagger-ui/index.html
+## Screenshots
+
+![Dashboard](Screenshots/Dashboard.png)
+
+![Employees](Screenshots/Employee.png)
+
+![Attendance](Screenshots/Attendance.png)
+
+![Payroll](Screenshots/Payroll.png)
